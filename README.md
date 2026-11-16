@@ -97,8 +97,8 @@ Python · Pandas · NumPy · yfinance · python-bcb · Plotly · Matplotlib · S
 ## Como executar
 
 ```bash
-git clone https://github.com/Vitor-neia/Analise-itub4-macroeconomia.git
-cd Analise-itub4-macroeconomia
+git clone https://github.com/Vitor-neia/itau-itub4-vs-cdi.git
+cd itau-itub4-vs-cdi
 pip install -r requirements.txt
 jupyter notebook "Análise ITUB4/Analise.ipynb"
 ```
