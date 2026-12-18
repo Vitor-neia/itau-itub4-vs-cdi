@@ -100,7 +100,7 @@ Python · Pandas · NumPy · yfinance · python-bcb · Plotly · Matplotlib · S
 git clone https://github.com/Vitor-neia/itau-itub4-vs-cdi.git
 cd itau-itub4-vs-cdi
 pip install -r requirements.txt
-jupyter notebook "Análise ITUB4/Analise.ipynb"
+jupyter notebook notebooks/analise_itub4.ipynb
 ```
 
 Para mudar o período ou o valor do aporte, altere `INICIO`, `FIM` e `APORTE_INICIAL` na primeira célula de código.
@@ -108,8 +108,8 @@ Para mudar o período ou o valor do aporte, altere `INICIO`, `FIM` e `APORTE_INI
 ## Estrutura do repositório
 
 ```
-├── Análise ITUB4/
-│   └── Analise.ipynb    # notebook com toda a análise
+├── notebooks/
+│   └── analise_itub4.ipynb    # notebook com toda a análise
 ├── img/                 # gráficos usados neste README
 ├── requirements.txt
 └── README.md
